@@ -1,9 +1,15 @@
 import { useEffect, useState } from "react";
 
 const CompanyCard = ({ companies }) => {
+  const pageNumbers = [0, 1, 2];
   const [userInput, setUserInput] = useState("");
   const [companyList, setCompanyList] = useState(companies);
   const [sortBy, setSortBy] = useState("");
+  const [currentPage,setCurrentPage]=useState(0);
+  const PAGE_SIZE=8;
+
+  const start=currentPage*PAGE_SIZE;
+  const end=start+PAGE_SIZE;
 
   useEffect(() => {
     const filteredCompanies = companies.filter(
@@ -16,10 +22,15 @@ const CompanyCard = ({ companies }) => {
 
     if (sortBy) {
       const sortedCompanies = [...companyList].sort((a, b) =>
-        a[sortBy].localeCompare(b[sortBy]) );
+        a[sortBy].localeCompare(b[sortBy])
+      );
       setCompanyList(sortedCompanies);
     }
-  }, [userInput,sortBy]);
+  }, [userInput, sortBy]);
+
+  const handlePage=(pageNumber)=>{
+    setCurrentPage(pageNumber);
+  }
 
   return (
     <div className="flex flex-col items-center">
@@ -43,7 +54,7 @@ const CompanyCard = ({ companies }) => {
         </select>
       </div>
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-2 gap-6 px-4">
-        {companyList.map((company) => (
+        {companyList.slice(start, end).map((company) => (
           <div
             key={company.id}
             className="p-5 border border-gray-200 rounded-xl shadow-sm hover:shadow-md transition bg-white"
@@ -54,6 +65,17 @@ const CompanyCard = ({ companies }) => {
             <p className="text-gray-600 text-sm">📍 {company.location}</p>
             <p className="text-gray-500 text-sm mt-1">🏢 {company.industry}</p>
           </div>
+        ))}
+      </div>
+      <div>
+        {pageNumbers.map((pageNumber) => (
+          <button
+            key={pageNumber}
+            className={`m-2 p-2 border border-gray-300 rounded-md shadow-sm  text-gray-700 ${pageNumber===currentPage&&'bg-violet-700 text-white'}`}
+            onClick={()=>handlePage(pageNumber)}
+          >
+            {pageNumber}
+          </button>
         ))}
       </div>
     </div>

@@ -1,22 +1,121 @@
 [
   { "id": 1, "name": "Celebrare", "location": "Jaipur", "industry": "Tech" },
-  { "id": 2, "name": "Magneq Software", "location": "Bangalore", "industry": "AI" },
-  { "id": 3, "name": "Evade Security", "location": "Delhi", "industry": "Cybersecurity" },
-  { "id": 4, "name": "Zetatek Technologies", "location": "Hyderabad", "industry": "Aerospace" },
+  {
+    "id": 2,
+    "name": "Magneq Software",
+    "location": "Bangalore",
+    "industry": "AI"
+  },
+  {
+    "id": 3,
+    "name": "Evade Security",
+    "location": "Delhi",
+    "industry": "Cybersecurity"
+  },
+  {
+    "id": 4,
+    "name": "Zetatek Technologies",
+    "location": "Hyderabad",
+    "industry": "Aerospace"
+  },
   { "id": 5, "name": "AlphaSoft", "location": "Pune", "industry": "Software" },
-  { "id": 6, "name": "Beta Systems", "location": "Mumbai", "industry": "Finance" },
-  { "id": 7, "name": "Gamma Labs", "location": "Chennai", "industry": "Biotech" },
-  { "id": 8, "name": "Delta Works", "location": "Bengaluru", "industry": "Hardware" },
+  {
+    "id": 6,
+    "name": "Beta Systems",
+    "location": "Mumbai",
+    "industry": "Finance"
+  },
+  {
+    "id": 7,
+    "name": "Gamma Labs",
+    "location": "Chennai",
+    "industry": "Biotech"
+  },
+  {
+    "id": 8,
+    "name": "Delta Works",
+    "location": "Bengaluru",
+    "industry": "Hardware"
+  },
   { "id": 9, "name": "Epsilon", "location": "Kolkata", "industry": "Retail" },
-  { "id": 10, "name": "Theta Solutions", "location": "Lucknow", "industry": "Consulting" },
+  {
+    "id": 10,
+    "name": "Theta Solutions",
+    "location": "Lucknow",
+    "industry": "Consulting"
+  },
   { "id": 11, "name": "Iota Tech", "location": "Noida", "industry": "Cloud" },
-  { "id": 12, "name": "Kappa Innovations", "location": "Ahmedabad", "industry": "Energy" },
-  { "id": 13, "name": "Lambda Systems", "location": "Surat", "industry": "Logistics" },
-  { "id": 14, "name": "Mu Dynamics", "location": "Vizag", "industry": "Telecom" },
+  {
+    "id": 12,
+    "name": "Kappa Innovations",
+    "location": "Ahmedabad",
+    "industry": "Energy"
+  },
+  {
+    "id": 13,
+    "name": "Lambda Systems",
+    "location": "Surat",
+    "industry": "Logistics"
+  },
+  {
+    "id": 14,
+    "name": "Mu Dynamics",
+    "location": "Vizag",
+    "industry": "Telecom"
+  },
   { "id": 15, "name": "NuSoft", "location": "Indore", "industry": "Software" },
-  { "id": 16, "name": "Omicron Labs", "location": "Mysore", "industry": "Research" },
-  { "id": 17, "name": "Pi Services", "location": "Bhubaneswar", "industry": "Healthcare" },
-  { "id": 18, "name": "Rho Associates", "location": "Patna", "industry": "Education" },
-  { "id": 19, "name": "Sigma Technologies", "location": "Nagpur", "industry": "Manufacturing" },
-  { "id": 20, "name": "Tau Systems", "location": "Raipur", "industry": "Automotive" }
+  {
+    "id": 16,
+    "name": "Omicron Labs",
+    "location": "Mysore",
+    "industry": "Research"
+  },
+  {
+    "id": 17,
+    "name": "Pi Services",
+    "location": "Bhubaneswar",
+    "industry": "Healthcare"
+  },
+  {
+    "id": 18,
+    "name": "Rho Associates",
+    "location": "Patna",
+    "industry": "Education"
+  },
+  {
+    "id": 19,
+    "name": "Sigma Technologies",
+    "location": "Nagpur",
+    "industry": "Manufacturing"
+  },
+  {
+    "id": 20,
+    "name": "Tau Systems",
+    "location": "Raipur",
+    "industry": "Automotive"
+  },
+  {
+    "id": 21,
+    "name": "Zeta Dynamics",
+    "location": "Coimbatore",
+    "industry": "Automation"
+  },
+  {
+    "id": 22,
+    "name": "Omega Analytics",
+    "location": "Chandigarh",
+    "industry": "Data Science"
+  },
+  {
+    "id": 23,
+    "name": "Photon Labs",
+    "location": "Trivandrum",
+    "industry": "AI Research"
+  },
+  {
+    "id": 24,
+    "name": "Astra Innovations",
+    "location": "Guwahati",
+    "industry": "Renewable Energy"
+  }
 ]

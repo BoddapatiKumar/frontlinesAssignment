@@ -24,7 +24,7 @@ function App() {
 
   return (
     <div className="flex flex-col items-center p-5">
-      <h1 className="font-bold text-3xl mb-6">Companies List</h1>
+      <h1 className="font-bold text-3xl mb-6 text-violet-700 shadow-md p-4 rounded-lg">Companies List</h1>
       <div className="mt-6 w-full">
        {loading?<h1 className="font-bold text-5xl text-center">Loading....</h1>:<CompanyCard companies={companies} />}
       </div>
